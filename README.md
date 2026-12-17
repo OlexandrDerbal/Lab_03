@@ -60,7 +60,7 @@ parsers розбирає та перевіряє поля, filters відбир�
 Попереднє меню доступне через python -m online_store.main.
 
 ## Git
-Звіт Zvit_03.docx входить до репозиторію. У папці Lab_03 виконайте
+Звіт_03.docx входить до репозиторію. У папці Lab_03 виконайте
 git log --oneline 4aedbe5..HEAD для перегляду комітів ЛР №3.
 Для публікації у власний порожній репозиторій після перевірки git remote -v
 виконайте git push -u origin main. Адреса https://github.com/OlexandrDerbal/Lab_03.git.
